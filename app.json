@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Modul6 Push Notification",
+    "slug": "modul6-push-notification",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "modul6push",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.abi.modul6push"
+    },
+    "ios": {
+      "bundleIdentifier": "com.abi.modul6push"
+    },
+    "plugins": ["expo-router", "expo-notifications"]
+  }
+}
